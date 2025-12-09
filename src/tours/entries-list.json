@@ -1,0 +1,52 @@
+{
+    "title": "Creating & Editing Entries",
+    "description": "Learn how to create, edit, and manage content entries.",
+    "icon": "edit",
+    "category": "content",
+    "priority": 10,
+    "autoStart": false,
+    "page": "entries*",
+    "steps": [
+        {
+            "element": "#sidebar",
+            "popover": {
+                "title": "Entry Sections",
+                "description": "Your entries are organized into sections. Click a section name to view all entries in that section.",
+                "side": "right",
+                "align": "start"
+            }
+        },
+        {
+            "element": "#main-content .tableview, #main-content .elements",
+            "popover": {
+                "title": "Entry List",
+                "description": "Here you see all entries in the selected section. Click any entry to edit it, or use the checkboxes to select multiple entries for bulk actions.",
+                "side": "left"
+            }
+        },
+        {
+            "element": "#header .btn.submit, .new-entry-btn, [href*=\"entries/\"][href*=\"/new\"]",
+            "popover": {
+                "title": "Create New Entry",
+                "description": "Click this button to create a new entry in the current section.",
+                "side": "bottom"
+            }
+        },
+        {
+            "element": ".search, #search",
+            "popover": {
+                "title": "Search Entries",
+                "description": "Use the search box to quickly find entries by title or other searchable fields.",
+                "side": "bottom"
+            }
+        },
+        {
+            "element": ".source-actions, .sort-btn, [data-sort-attr]",
+            "popover": {
+                "title": "Sort & Filter",
+                "description": "Change how entries are sorted and filtered using these controls.",
+                "side": "bottom"
+            }
+        }
+    ]
+}

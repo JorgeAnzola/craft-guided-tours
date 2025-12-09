@@ -1,0 +1,76 @@
+{
+    "title": "The Entry Editor",
+    "description": "Master the entry editing interface - fields, live preview, and publishing.",
+    "icon": "pencil",
+    "category": "content",
+    "priority": 11,
+    "autoStart": false,
+    "page": "entries/*/*",
+    "steps": [
+        {
+            "element": "#title-field, #title, input[name=\"title\"]",
+            "popover": {
+                "title": "Entry Title",
+                "description": "Every entry needs a title. This is usually displayed as the headline and used to identify the entry.",
+                "side": "bottom"
+            }
+        },
+        {
+            "element": "#fields, .field:first-of-type",
+            "popover": {
+                "title": "Content Fields",
+                "description": "Below the title are your custom fields. These vary depending on the entry type - you might have text fields, images, categories, and more.",
+                "side": "top"
+            }
+        },
+        {
+            "element": "#sidebar, .meta-pane",
+            "popover": {
+                "title": "Entry Settings",
+                "description": "The sidebar contains important settings like the entry's slug (URL), author, post date, and whether it's enabled.",
+                "side": "left",
+                "align": "start"
+            }
+        },
+        {
+            "element": "#enabled, .status-field, .enabledswitch",
+            "popover": {
+                "title": "Enable/Disable",
+                "description": "Toggle this to control whether the entry is live on your site. Disabled entries are saved but not publicly visible.",
+                "side": "left"
+            }
+        },
+        {
+            "element": "#slug-field, .slug-field, input[name=\"slug\"]",
+            "popover": {
+                "title": "Entry Slug",
+                "description": "The slug is the URL-friendly version of the title. It's auto-generated but you can customize it.",
+                "side": "left"
+            }
+        },
+        {
+            "element": ".btn.submit, #save-btn-container, [type=\"submit\"]",
+            "popover": {
+                "title": "Save Entry",
+                "description": "Click here to save your changes. The dropdown arrow provides options like 'Save and add another' or create a draft.",
+                "side": "bottom"
+            }
+        },
+        {
+            "element": ".preview-btn, #preview-btn, [data-preview]",
+            "popover": {
+                "title": "Live Preview",
+                "description": "Click to open a live preview of your entry. You'll see changes as you type - no need to save first!",
+                "side": "bottom"
+            }
+        },
+        {
+            "element": ".revisions, #revision-btn, [data-action=\"showRevisions\"]",
+            "popover": {
+                "title": "Revisions",
+                "description": "Craft automatically saves revisions of your entries. Click here to view previous versions or restore an older version.",
+                "side": "bottom"
+            }
+        }
+    ]
+}

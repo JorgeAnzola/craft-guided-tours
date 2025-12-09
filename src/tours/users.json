@@ -1,0 +1,44 @@
+{
+    "title": "Managing Users",
+    "description": "Learn how to manage users, permissions, and user groups.",
+    "icon": "users",
+    "category": "advanced",
+    "priority": 30,
+    "autoStart": false,
+    "page": "users*",
+    "steps": [
+        {
+            "element": "#sidebar",
+            "popover": {
+                "title": "User Groups",
+                "description": "Users can be organized into groups. Each group can have different permissions for what they can access and edit.",
+                "side": "right",
+                "align": "start"
+            }
+        },
+        {
+            "element": "#main-content .elements, .tableview",
+            "popover": {
+                "title": "User List",
+                "description": "View all users in your system. Click a user to edit their profile and permissions.",
+                "side": "left"
+            }
+        },
+        {
+            "element": ".btn.submit, [href*=\"users/new\"]",
+            "popover": {
+                "title": "Add New User",
+                "description": "Click here to invite or create a new user. You can set their permissions and add them to groups.",
+                "side": "bottom"
+            }
+        },
+        {
+            "element": ".search, #search",
+            "popover": {
+                "title": "Search Users",
+                "description": "Search for users by name, email, or username.",
+                "side": "bottom"
+            }
+        }
+    ]
+}

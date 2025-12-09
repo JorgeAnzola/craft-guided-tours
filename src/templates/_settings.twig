@@ -1,0 +1,53 @@
+{% extends "_layouts/cp" %}
+{% import "_includes/forms" as forms %}
+
+{% set title = "Guided Tours Settings"|t('guided-tours') %}
+
+{% block content %}
+    {{ forms.lightswitchField({
+        label: "Enable Plugin"|t('guided-tours'),
+        instructions: "Enable or disable the Guided Tours plugin"|t('guided-tours'),
+        id: 'enabled',
+        name: 'enabled',
+        on: settings.enabled
+    }) }}
+
+    {{ forms.lightswitchField({
+        label: "Show Welcome Tour"|t('guided-tours'),
+        instructions: "Automatically show the welcome tour to new users"|t('guided-tours'),
+        id: 'showWelcomeTour',
+        name: 'showWelcomeTour',
+        on: settings.showWelcomeTour
+    }) }}
+
+    {{ forms.lightswitchField({
+        label: "Show Floating Help Button"|t('guided-tours'),
+        instructions: "Display the floating help button on pages with available tours"|t('guided-tours'),
+        id: 'showFloatingButton',
+        name: 'showFloatingButton',
+        on: settings.showFloatingButton
+    }) }}
+
+    {{ forms.textareaField({
+        label: "Custom Tour Paths"|t('guided-tours'),
+        instructions: "Additional file system paths to load custom tours from (one per line)"|t('guided-tours'),
+        id: 'customTourPaths',
+        name: 'customTourPaths',
+        value: settings.customTourPaths|join('\n'),
+        rows: 3,
+        placeholder: "/path/to/custom/tours"
+    }) }}
+
+    <hr>
+
+    <div class="field">
+        <div class="heading">
+            <h2>{{ "About Guided Tours"|t('guided-tours') }}</h2>
+        </div>
+        <div class="instructions">
+            <p>{{ "Guided Tours provides interactive walkthroughs to help users learn and navigate the Craft CMS control panel."|t('guided-tours') }}</p>
+            <p>{{ "Users can access tours from the 'Help & Tours' menu item or via the floating help button on relevant pages."|t('guided-tours') }}</p>
+            <p><a href="https://github.com/nystudio107/craft-guided-tours" target="_blank" rel="noopener">{{ "View Documentation"|t('guided-tours') }} →</a></p>
+        </div>
+    </div>
+{% endblock %}

@@ -1,0 +1,36 @@
+{
+    "title": "Global Content",
+    "description": "Learn about globals - content that appears across your entire site.",
+    "icon": "globe",
+    "category": "content",
+    "priority": 16,
+    "autoStart": false,
+    "page": "globals*",
+    "steps": [
+        {
+            "element": "#sidebar",
+            "popover": {
+                "title": "Global Sets",
+                "description": "Globals are single pieces of content that exist site-wide, like company information, footer content, or site settings.",
+                "side": "right",
+                "align": "start"
+            }
+        },
+        {
+            "element": "#fields, .field",
+            "popover": {
+                "title": "Global Fields",
+                "description": "Each global set has its own fields. Changes here affect the entire site - for example, updating your company phone number.",
+                "side": "top"
+            }
+        },
+        {
+            "element": ".btn.submit",
+            "popover": {
+                "title": "Save Changes",
+                "description": "Save your changes to update the global content across your site.",
+                "side": "bottom"
+            }
+        }
+    ]
+}

@@ -1,0 +1,335 @@
+/**
+ * Guided Tours - CSS Styles
+ * 
+ * Custom styles that integrate with Craft CMS control panel styling
+ */
+
+/* Override Driver.js popover to match Craft's styling */
+.driver-popover {
+    background-color: #fff !important;
+    color: #3f4d5a !important;
+    border: 1px solid #e3e5e8 !important;
+    border-radius: 8px !important;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2) !important;
+    max-width: 380px !important;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+}
+
+/* Popover title */
+.driver-popover .driver-popover-title {
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    color: #1c2025 !important;
+    margin-bottom: 8px !important;
+}
+
+/* Popover description */
+.driver-popover .driver-popover-description {
+    font-size: 14px !important;
+    color: #596673 !important;
+    line-height: 1.6 !important;
+}
+
+/* Progress text */
+.driver-popover .driver-popover-progress-text {
+    font-size: 12px !important;
+    color: #8f98a3 !important;
+}
+
+/* Footer with buttons */
+.driver-popover .driver-popover-footer {
+    margin-top: 16px !important;
+    padding-top: 16px !important;
+    border-top: 1px solid #e3e5e8 !important;
+}
+
+/* Buttons base style */
+.driver-popover .driver-popover-footer button {
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    padding: 8px 16px !important;
+    border-radius: 6px !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+    text-shadow: none !important;
+}
+
+/* Previous button */
+.driver-popover .driver-popover-prev-btn {
+    background: #f3f4f6 !important;
+    color: #3f4d5a !important;
+    border: 1px solid #e3e5e8 !important;
+}
+
+.driver-popover .driver-popover-prev-btn:hover {
+    background: #e5e7eb !important;
+    color: #1c2025 !important;
+}
+
+/* Next button - Primary color (Craft red) */
+.driver-popover .driver-popover-next-btn {
+    background: #e5422b !important;
+    color: white !important;
+    border: none !important;
+}
+
+.driver-popover .driver-popover-next-btn:hover {
+    background: #cf3a25 !important;
+}
+
+/* Close button */
+.driver-popover .driver-popover-close-btn {
+    color: #8f98a3 !important;
+    font-size: 24px !important;
+    width: 32px !important;
+    height: 32px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.driver-popover .driver-popover-close-btn:hover {
+    color: #3f4d5a !important;
+}
+
+/* Arrow */
+.driver-popover .driver-popover-arrow {
+    border: 8px solid transparent !important;
+}
+
+.driver-popover .driver-popover-arrow-side-left {
+    border-left-color: #fff !important;
+}
+
+.driver-popover .driver-popover-arrow-side-right {
+    border-right-color: #fff !important;
+}
+
+.driver-popover .driver-popover-arrow-side-top {
+    border-top-color: #fff !important;
+}
+
+.driver-popover .driver-popover-arrow-side-bottom {
+    border-bottom-color: #fff !important;
+}
+
+/* Overlay - lighter */
+.driver-overlay {
+    background: rgba(0, 0, 0, 0.5) !important;
+}
+
+/* Highlight animation */
+.driver-active-element {
+    animation: pulse-highlight 2s ease-in-out infinite !important;
+}
+
+@keyframes pulse-highlight {
+    0%, 100% {
+        box-shadow: 0 0 0 4px rgba(229, 66, 43, 0.3);
+    }
+    50% {
+        box-shadow: 0 0 0 8px rgba(229, 66, 43, 0.1);
+    }
+}
+
+/* Tours index page styles */
+.guided-tours-index {
+    max-width: 900px;
+    padding: 24px;
+}
+
+.guided-tours-header {
+    margin-bottom: 32px;
+}
+
+.guided-tours-header h1 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #1c2025;
+}
+
+.guided-tours-header p {
+    color: #596673;
+    font-size: 14px;
+}
+
+.tour-category {
+    margin-bottom: 32px;
+}
+
+.tour-category-title {
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #8f98a3;
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #e3e5e8;
+}
+
+.tour-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+}
+
+.tour-card {
+    background: #fff;
+    border: 1px solid #e3e5e8;
+    border-radius: 8px;
+    padding: 20px;
+    transition: all 0.2s ease;
+    cursor: pointer;
+    position: relative;
+}
+
+.tour-card:hover {
+    border-color: #e5422b;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(229, 66, 43, 0.15);
+}
+
+.tour-card.completed {
+    opacity: 0.7;
+    background: #f9fafb;
+}
+
+.tour-card.completed::after {
+    content: '✓';
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 24px;
+    height: 24px;
+    background: #22c55e;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.tour-card-icon {
+    width: 40px;
+    height: 40px;
+    background: #f3f4f6;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+}
+
+.tour-card-icon svg {
+    width: 20px;
+    height: 20px;
+    color: #e5422b;
+}
+
+.tour-card-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #1c2025;
+}
+
+.tour-card-description {
+    font-size: 13px;
+    color: #596673;
+    line-height: 1.5;
+    margin-bottom: 16px;
+}
+
+.tour-card-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #8f98a3;
+}
+
+.tour-card-steps {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.tour-card-btn {
+    font-size: 13px;
+    font-weight: 500;
+    color: #e5422b;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+.tour-card-btn:hover {
+    text-decoration: underline;
+}
+
+/* Reset tour link */
+.tour-reset-link {
+    font-size: 12px;
+    color: #8f98a3;
+    text-decoration: none;
+}
+
+.tour-reset-link:hover {
+    color: #e5422b;
+    text-decoration: underline;
+}
+
+/* Start tour button floating on pages */
+.guided-tours-trigger {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    width: 48px;
+    height: 48px;
+    background: #e5422b;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(229, 66, 43, 0.4);
+    transition: all 0.2s ease;
+    z-index: 1000;
+}
+
+.guided-tours-trigger:hover {
+    background: #cf3a25;
+    transform: scale(1.1);
+}
+
+.guided-tours-trigger svg {
+    width: 24px;
+    height: 24px;
+}
+
+/* Tooltip for trigger button */
+.guided-tours-trigger::before {
+    content: attr(data-tooltip);
+    position: absolute;
+    right: 60px;
+    white-space: nowrap;
+    background: #1c2025;
+    color: #fff;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease;
+}
+
+.guided-tours-trigger:hover::before {
+    opacity: 1;
+}

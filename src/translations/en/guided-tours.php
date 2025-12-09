@@ -1,0 +1,137 @@
+<?php
+/**
+ * Guided Tours translations (English)
+ */
+
+return [
+    // Navigation & UI
+    'Help & Tours' => 'Help & Tours',
+    'Learn how to use Craft CMS with interactive guided tours. Click any tour to start.' => 'Learn how to use Craft CMS with interactive guided tours. Click any tour to start.',
+    'Start Tour' => 'Start Tour',
+    'Reset' => 'Reset',
+    'Reset this tour?' => 'Reset this tour?',
+    'steps' => 'steps',
+    'No tours available.' => 'No tours available.',
+    'Tour not found.' => 'Tour not found.',
+    'Tour has been reset. It will show again.' => 'Tour has been reset. It will show again.',
+    'Failed to reset tour.' => 'Failed to reset tour.',
+    'This tour is not available on the current page.' => 'This tour is not available on the current page.',
+
+    // Driver.js buttons
+    'Next' => 'Next',
+    'Previous' => 'Previous',
+    'Done' => 'Done',
+    'Close' => 'Close',
+    'Skip Tour' => 'Skip Tour',
+    'Step {current} of {total}' => 'Step {current} of {total}',
+
+    // Categories
+    'Getting Started' => 'Getting Started',
+    'Content Management' => 'Content Management',
+    'Assets & Media' => 'Assets & Media',
+    'Advanced Features' => 'Advanced Features',
+
+    // Welcome Tour
+    'Welcome to Craft CMS' => 'Welcome to Craft CMS',
+    'Get a quick overview of the control panel and how to navigate around.' => 'Get a quick overview of the control panel and how to navigate around.',
+    'Main Navigation' => 'Main Navigation',
+    'This is your main navigation sidebar. From here you can access all areas of your site: entries, assets, users, and more.' => 'This is your main navigation sidebar. From here you can access all areas of your site: entries, assets, users, and more.',
+    'Dashboard' => 'Dashboard',
+    'The Dashboard shows recent activity and quick stats about your site. You can customize what appears here.' => 'The Dashboard shows recent activity and quick stats about your site. You can customize what appears here.',
+    'Entries' => 'Entries',
+    'Entries are where your main content lives - blog posts, pages, news articles, and any other content you create.' => 'Entries are where your main content lives - blog posts, pages, news articles, and any other content you create.',
+    'Assets' => 'Assets',
+    'Assets are your files - images, documents, videos. You can organize them into volumes and folders.' => 'Assets are your files - images, documents, videos. You can organize them into volumes and folders.',
+    'Categories' => 'Categories',
+    'Categories help you organize your content. You can create category groups to tag and classify your entries.' => 'Categories help you organize your content. You can create category groups to tag and classify your entries.',
+    'Your Account' => 'Your Account',
+    'Click here to access your profile settings, change your password, or log out.' => 'Click here to access your profile settings, change your password, or log out.',
+    'Quick Actions' => 'Quick Actions',
+    'Use these buttons for quick access to site settings, documentation, and other utilities.' => 'Use these buttons for quick access to site settings, documentation, and other utilities.',
+    'Main Content Area' => 'Main Content Area',
+    'This is where you\'ll see your content and work on editing. The layout changes based on what section you\'re in.' => 'This is where you\'ll see your content and work on editing. The layout changes based on what section you\'re in.',
+
+    // Entries List Tour
+    'Creating & Editing Entries' => 'Creating & Editing Entries',
+    'Learn how to create, edit, and manage content entries.' => 'Learn how to create, edit, and manage content entries.',
+    'Entry Sections' => 'Entry Sections',
+    'Your entries are organized into sections. Click a section name to view all entries in that section.' => 'Your entries are organized into sections. Click a section name to view all entries in that section.',
+    'Entry List' => 'Entry List',
+    'Here you see all entries in the selected section. Click any entry to edit it, or use the checkboxes to select multiple entries for bulk actions.' => 'Here you see all entries in the selected section. Click any entry to edit it, or use the checkboxes to select multiple entries for bulk actions.',
+    'Create New Entry' => 'Create New Entry',
+    'Click this button to create a new entry in the current section.' => 'Click this button to create a new entry in the current section.',
+    'Search Entries' => 'Search Entries',
+    'Use the search box to quickly find entries by title or other searchable fields.' => 'Use the search box to quickly find entries by title or other searchable fields.',
+    'Sort & Filter' => 'Sort & Filter',
+    'Change how entries are sorted and filtered using these controls.' => 'Change how entries are sorted and filtered using these controls.',
+
+    // Entry Editor Tour
+    'The Entry Editor' => 'The Entry Editor',
+    'Master the entry editing interface - fields, live preview, and publishing.' => 'Master the entry editing interface - fields, live preview, and publishing.',
+    'Entry Title' => 'Entry Title',
+    'Every entry needs a title. This is usually displayed as the headline and used to identify the entry.' => 'Every entry needs a title. This is usually displayed as the headline and used to identify the entry.',
+    'Content Fields' => 'Content Fields',
+    'Below the title are your custom fields. These vary depending on the entry type - you might have text fields, images, categories, and more.' => 'Below the title are your custom fields. These vary depending on the entry type - you might have text fields, images, categories, and more.',
+    'Entry Settings' => 'Entry Settings',
+    'The sidebar contains important settings like the entry\'s slug (URL), author, post date, and whether it\'s enabled.' => 'The sidebar contains important settings like the entry\'s slug (URL), author, post date, and whether it\'s enabled.',
+    'Enable/Disable' => 'Enable/Disable',
+    'Toggle this to control whether the entry is live on your site. Disabled entries are saved but not publicly visible.' => 'Toggle this to control whether the entry is live on your site. Disabled entries are saved but not publicly visible.',
+    'Entry Slug' => 'Entry Slug',
+    'The slug is the URL-friendly version of the title. It\'s auto-generated but you can customize it.' => 'The slug is the URL-friendly version of the title. It\'s auto-generated but you can customize it.',
+    'Save Entry' => 'Save Entry',
+    'Click here to save your changes. The dropdown arrow provides options like \'Save and add another\' or create a draft.' => 'Click here to save your changes. The dropdown arrow provides options like \'Save and add another\' or create a draft.',
+    'Live Preview' => 'Live Preview',
+    'Click to open a live preview of your entry. You\'ll see changes as you type - no need to save first!' => 'Click to open a live preview of your entry. You\'ll see changes as you type - no need to save first!',
+    'Revisions' => 'Revisions',
+    'Craft automatically saves revisions of your entries. Click here to view previous versions or restore an older version.' => 'Craft automatically saves revisions of your entries. Click here to view previous versions or restore an older version.',
+
+    // Assets Tour
+    'Managing Assets' => 'Managing Assets',
+    'Learn how to upload, organize, and manage your files and images.' => 'Learn how to upload, organize, and manage your files and images.',
+    'Asset Volumes' => 'Asset Volumes',
+    'Assets are organized into volumes (like \'Images\' or \'Documents\'). Each volume can have its own settings and permissions.' => 'Assets are organized into volumes (like \'Images\' or \'Documents\'). Each volume can have its own settings and permissions.',
+    'Asset Browser' => 'Asset Browser',
+    'Browse your files here. You can switch between thumbnail view and list view. Double-click any asset to edit its details.' => 'Browse your files here. You can switch between thumbnail view and list view. Double-click any asset to edit its details.',
+    'Upload Files' => 'Upload Files',
+    'Click here to upload new files, or simply drag and drop files directly into the browser area.' => 'Click here to upload new files, or simply drag and drop files directly into the browser area.',
+    'Create Folders' => 'Create Folders',
+    'Organize your assets into folders to keep things tidy. You can nest folders within folders.' => 'Organize your assets into folders to keep things tidy. You can nest folders within folders.',
+    'Search Assets' => 'Search Assets',
+    'Search for assets by filename, title, or other metadata.' => 'Search for assets by filename, title, or other metadata.',
+    'View Options' => 'View Options',
+    'Switch between thumbnail grid view and detailed list view depending on your preference.' => 'Switch between thumbnail grid view and detailed list view depending on your preference.',
+
+    // Users Tour
+    'Managing Users' => 'Managing Users',
+    'Learn how to manage users, permissions, and user groups.' => 'Learn how to manage users, permissions, and user groups.',
+    'User Groups' => 'User Groups',
+    'Users can be organized into groups. Each group can have different permissions for what they can access and edit.' => 'Users can be organized into groups. Each group can have different permissions for what they can access and edit.',
+    'User List' => 'User List',
+    'View all users in your system. Click a user to edit their profile and permissions.' => 'View all users in your system. Click a user to edit their profile and permissions.',
+    'Add New User' => 'Add New User',
+    'Click here to invite or create a new user. You can set their permissions and add them to groups.' => 'Click here to invite or create a new user. You can set their permissions and add them to groups.',
+    'Search Users' => 'Search Users',
+    'Search for users by name, email, or username.' => 'Search for users by name, email, or username.',
+
+    // Categories Tour
+    'Categories & Organization' => 'Categories & Organization',
+    'Learn how to use categories to organize your content.' => 'Learn how to use categories to organize your content.',
+    'Category Groups' => 'Category Groups',
+    'Categories are organized into groups. Each group serves a different purpose - like \'Topics\', \'Tags\', or \'Departments\'.' => 'Categories are organized into groups. Each group serves a different purpose - like \'Topics\', \'Tags\', or \'Departments\'.',
+    'Category List' => 'Category List',
+    'View and manage categories in the selected group. Categories can be nested to create hierarchies.' => 'View and manage categories in the selected group. Categories can be nested to create hierarchies.',
+    'Create Category' => 'Create Category',
+    'Add new categories to organize your content. Categories can have their own fields for additional information.' => 'Add new categories to organize your content. Categories can have their own fields for additional information.',
+    'Reorder Categories' => 'Reorder Categories',
+    'Drag and drop categories to reorder them or nest them under other categories.' => 'Drag and drop categories to reorder them or nest them under other categories.',
+
+    // Globals Tour
+    'Global Content' => 'Global Content',
+    'Learn about globals - content that appears across your entire site.' => 'Learn about globals - content that appears across your entire site.',
+    'Global Sets' => 'Global Sets',
+    'Globals are single pieces of content that exist site-wide, like company information, footer content, or site settings.' => 'Globals are single pieces of content that exist site-wide, like company information, footer content, or site settings.',
+    'Global Fields' => 'Global Fields',
+    'Each global set has its own fields. Changes here affect the entire site - for example, updating your company phone number.' => 'Each global set has its own fields. Changes here affect the entire site - for example, updating your company phone number.',
+    'Save Changes' => 'Save Changes',
+    'Save your changes to update the global content across your site.' => 'Save your changes to update the global content across your site.',
+];

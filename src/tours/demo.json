@@ -1,0 +1,19 @@
+{
+    "title": "Demo Tour",
+    "description": "A quick demo showing how guided tours work.",
+    "icon": "info",
+    "category": "getting-started",
+    "priority": 0,
+    "autoStart": false,
+    "steps": [
+        {
+            "element": "#nav-settings",
+            "popover": {
+                "title": "Settings",
+                "description": "This is the Settings section. Here you can configure your site, manage plugins, and customize Craft CMS to your needs.",
+                "side": "right",
+                "align": "center"
+            }
+        }
+    ]
+}

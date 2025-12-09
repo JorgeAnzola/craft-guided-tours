@@ -1,0 +1,78 @@
+{
+    "title": "Welcome to Craft CMS",
+    "description": "Get a quick overview of the control panel and how to navigate around.",
+    "icon": "home",
+    "category": "getting-started",
+    "priority": 1,
+    "autoStart": true,
+    "page": "dashboard",
+    "steps": [
+        {
+            "element": "#global-sidebar",
+            "popover": {
+                "title": "Main Navigation",
+                "description": "This is your main navigation sidebar. From here you can access all areas of your site: entries, assets, users, and more.",
+                "side": "right",
+                "align": "start"
+            }
+        },
+        {
+            "element": "#nav-dashboard",
+            "popover": {
+                "title": "Dashboard",
+                "description": "The Dashboard shows recent activity and quick stats about your site. You can customize what appears here.",
+                "side": "right"
+            }
+        },
+        {
+            "element": "#nav-entries",
+            "popover": {
+                "title": "Entries",
+                "description": "Entries are where your main content lives - blog posts, pages, news articles, and any other content you create.",
+                "side": "right"
+            }
+        },
+        {
+            "element": "#nav-assets",
+            "popover": {
+                "title": "Assets",
+                "description": "Assets are your files - images, documents, videos. You can organize them into volumes and folders.",
+                "side": "right"
+            }
+        },
+        {
+            "element": "#nav-categories",
+            "popover": {
+                "title": "Categories",
+                "description": "Categories help you organize your content. You can create category groups to tag and classify your entries.",
+                "side": "right"
+            }
+        },
+        {
+            "element": "#user-info",
+            "popover": {
+                "title": "Your Account",
+                "description": "Click here to access your profile settings, change your password, or log out.",
+                "side": "bottom",
+                "align": "end"
+            }
+        },
+        {
+            "element": "#header-actions",
+            "popover": {
+                "title": "Quick Actions",
+                "description": "Use these buttons for quick access to site settings, documentation, and other utilities.",
+                "side": "bottom"
+            }
+        },
+        {
+            "element": "#main-content",
+            "popover": {
+                "title": "Main Content Area",
+                "description": "This is where you'll see your content and work on editing. The layout changes based on what section you're in.",
+                "side": "left",
+                "align": "center"
+            }
+        }
+    ]
+}

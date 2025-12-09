@@ -1,0 +1,137 @@
+<?php
+/**
+ * Guided Tours translations (Spanish)
+ */
+
+return [
+    // Navigation & UI
+    'Help & Tours' => 'Ayuda y Tours',
+    'Learn how to use Craft CMS with interactive guided tours. Click any tour to start.' => 'Aprende a usar Craft CMS con tours interactivos guiados. Haz clic en cualquier tour para comenzar.',
+    'Start Tour' => 'Iniciar Tour',
+    'Reset' => 'Reiniciar',
+    'Reset this tour?' => '¿Reiniciar este tour?',
+    'steps' => 'pasos',
+    'No tours available.' => 'No hay tours disponibles.',
+    'Tour not found.' => 'Tour no encontrado.',
+    'Tour has been reset. It will show again.' => 'El tour ha sido reiniciado. Aparecerá nuevamente.',
+    'Failed to reset tour.' => 'Error al reiniciar el tour.',
+    'This tour is not available on the current page.' => 'Este tour no está disponible en la página actual.',
+
+    // Driver.js buttons
+    'Next' => 'Siguiente',
+    'Previous' => 'Anterior',
+    'Done' => 'Listo',
+    'Close' => 'Cerrar',
+    'Skip Tour' => 'Saltar Tour',
+    'Step {current} of {total}' => 'Paso {current} de {total}',
+
+    // Categories
+    'Getting Started' => 'Primeros Pasos',
+    'Content Management' => 'Gestión de Contenido',
+    'Assets & Media' => 'Archivos y Medios',
+    'Advanced Features' => 'Funciones Avanzadas',
+
+    // Welcome Tour
+    'Welcome to Craft CMS' => 'Bienvenido a Craft CMS',
+    'Get a quick overview of the control panel and how to navigate around.' => 'Obtén una vista rápida del panel de control y cómo navegar.',
+    'Main Navigation' => 'Navegación Principal',
+    'This is your main navigation sidebar. From here you can access all areas of your site: entries, assets, users, and more.' => 'Esta es tu barra lateral de navegación principal. Desde aquí puedes acceder a todas las áreas de tu sitio: entradas, archivos, usuarios y más.',
+    'Dashboard' => 'Panel Principal',
+    'The Dashboard shows recent activity and quick stats about your site. You can customize what appears here.' => 'El Panel Principal muestra la actividad reciente y estadísticas rápidas de tu sitio. Puedes personalizar lo que aparece aquí.',
+    'Entries' => 'Entradas',
+    'Entries are where your main content lives - blog posts, pages, news articles, and any other content you create.' => 'Las entradas son donde vive tu contenido principal: publicaciones de blog, páginas, artículos de noticias y cualquier otro contenido que crees.',
+    'Assets' => 'Archivos',
+    'Assets are your files - images, documents, videos. You can organize them into volumes and folders.' => 'Los archivos son tus ficheros: imágenes, documentos, videos. Puedes organizarlos en volúmenes y carpetas.',
+    'Categories' => 'Categorías',
+    'Categories help you organize your content. You can create category groups to tag and classify your entries.' => 'Las categorías te ayudan a organizar tu contenido. Puedes crear grupos de categorías para etiquetar y clasificar tus entradas.',
+    'Your Account' => 'Tu Cuenta',
+    'Click here to access your profile settings, change your password, or log out.' => 'Haz clic aquí para acceder a la configuración de tu perfil, cambiar tu contraseña o cerrar sesión.',
+    'Quick Actions' => 'Acciones Rápidas',
+    'Use these buttons for quick access to site settings, documentation, and other utilities.' => 'Usa estos botones para acceso rápido a la configuración del sitio, documentación y otras utilidades.',
+    'Main Content Area' => 'Área de Contenido Principal',
+    'This is where you\'ll see your content and work on editing. The layout changes based on what section you\'re in.' => 'Aquí es donde verás tu contenido y trabajarás en la edición. El diseño cambia según la sección en la que estés.',
+
+    // Entries List Tour
+    'Creating & Editing Entries' => 'Crear y Editar Entradas',
+    'Learn how to create, edit, and manage content entries.' => 'Aprende cómo crear, editar y gestionar entradas de contenido.',
+    'Entry Sections' => 'Secciones de Entradas',
+    'Your entries are organized into sections. Click a section name to view all entries in that section.' => 'Tus entradas están organizadas en secciones. Haz clic en el nombre de una sección para ver todas las entradas.',
+    'Entry List' => 'Lista de Entradas',
+    'Here you see all entries in the selected section. Click any entry to edit it, or use the checkboxes to select multiple entries for bulk actions.' => 'Aquí ves todas las entradas de la sección seleccionada. Haz clic en cualquier entrada para editarla, o usa las casillas para seleccionar múltiples entradas.',
+    'Create New Entry' => 'Crear Nueva Entrada',
+    'Click this button to create a new entry in the current section.' => 'Haz clic en este botón para crear una nueva entrada en la sección actual.',
+    'Search Entries' => 'Buscar Entradas',
+    'Use the search box to quickly find entries by title or other searchable fields.' => 'Usa el cuadro de búsqueda para encontrar rápidamente entradas por título u otros campos.',
+    'Sort & Filter' => 'Ordenar y Filtrar',
+    'Change how entries are sorted and filtered using these controls.' => 'Cambia cómo se ordenan y filtran las entradas usando estos controles.',
+
+    // Entry Editor Tour
+    'The Entry Editor' => 'El Editor de Entradas',
+    'Master the entry editing interface - fields, live preview, and publishing.' => 'Domina la interfaz de edición de entradas: campos, vista previa en vivo y publicación.',
+    'Entry Title' => 'Título de la Entrada',
+    'Every entry needs a title. This is usually displayed as the headline and used to identify the entry.' => 'Cada entrada necesita un título. Este se muestra generalmente como encabezado y se usa para identificar la entrada.',
+    'Content Fields' => 'Campos de Contenido',
+    'Below the title are your custom fields. These vary depending on the entry type - you might have text fields, images, categories, and more.' => 'Debajo del título están tus campos personalizados. Estos varían según el tipo de entrada: puedes tener campos de texto, imágenes, categorías y más.',
+    'Entry Settings' => 'Configuración de la Entrada',
+    'The sidebar contains important settings like the entry\'s slug (URL), author, post date, and whether it\'s enabled.' => 'La barra lateral contiene configuraciones importantes como el slug (URL) de la entrada, autor, fecha de publicación y si está habilitada.',
+    'Enable/Disable' => 'Habilitar/Deshabilitar',
+    'Toggle this to control whether the entry is live on your site. Disabled entries are saved but not publicly visible.' => 'Activa o desactiva esto para controlar si la entrada está activa en tu sitio. Las entradas deshabilitadas se guardan pero no son visibles públicamente.',
+    'Entry Slug' => 'Slug de la Entrada',
+    'The slug is the URL-friendly version of the title. It\'s auto-generated but you can customize it.' => 'El slug es la versión amigable para URL del título. Se genera automáticamente pero puedes personalizarlo.',
+    'Save Entry' => 'Guardar Entrada',
+    'Click here to save your changes. The dropdown arrow provides options like \'Save and add another\' or create a draft.' => 'Haz clic aquí para guardar tus cambios. La flecha desplegable ofrece opciones como "Guardar y agregar otra" o crear un borrador.',
+    'Live Preview' => 'Vista Previa en Vivo',
+    'Click to open a live preview of your entry. You\'ll see changes as you type - no need to save first!' => '¡Haz clic para abrir una vista previa en vivo de tu entrada. Verás los cambios mientras escribes, sin necesidad de guardar primero!',
+    'Revisions' => 'Revisiones',
+    'Craft automatically saves revisions of your entries. Click here to view previous versions or restore an older version.' => 'Craft guarda automáticamente revisiones de tus entradas. Haz clic aquí para ver versiones anteriores o restaurar una versión antigua.',
+
+    // Assets Tour
+    'Managing Assets' => 'Gestión de Archivos',
+    'Learn how to upload, organize, and manage your files and images.' => 'Aprende cómo subir, organizar y gestionar tus archivos e imágenes.',
+    'Asset Volumes' => 'Volúmenes de Archivos',
+    'Assets are organized into volumes (like \'Images\' or \'Documents\'). Each volume can have its own settings and permissions.' => 'Los archivos se organizan en volúmenes (como "Imágenes" o "Documentos"). Cada volumen puede tener su propia configuración y permisos.',
+    'Asset Browser' => 'Explorador de Archivos',
+    'Browse your files here. You can switch between thumbnail view and list view. Double-click any asset to edit its details.' => 'Explora tus archivos aquí. Puedes cambiar entre vista de miniaturas y vista de lista. Haz doble clic en cualquier archivo para editar sus detalles.',
+    'Upload Files' => 'Subir Archivos',
+    'Click here to upload new files, or simply drag and drop files directly into the browser area.' => 'Haz clic aquí para subir nuevos archivos, o simplemente arrastra y suelta archivos directamente en el área del explorador.',
+    'Create Folders' => 'Crear Carpetas',
+    'Organize your assets into folders to keep things tidy. You can nest folders within folders.' => 'Organiza tus archivos en carpetas para mantener todo ordenado. Puedes anidar carpetas dentro de carpetas.',
+    'Search Assets' => 'Buscar Archivos',
+    'Search for assets by filename, title, or other metadata.' => 'Busca archivos por nombre, título u otros metadatos.',
+    'View Options' => 'Opciones de Vista',
+    'Switch between thumbnail grid view and detailed list view depending on your preference.' => 'Cambia entre vista de cuadrícula de miniaturas y vista de lista detallada según tu preferencia.',
+
+    // Users Tour
+    'Managing Users' => 'Gestión de Usuarios',
+    'Learn how to manage users, permissions, and user groups.' => 'Aprende cómo gestionar usuarios, permisos y grupos de usuarios.',
+    'User Groups' => 'Grupos de Usuarios',
+    'Users can be organized into groups. Each group can have different permissions for what they can access and edit.' => 'Los usuarios pueden organizarse en grupos. Cada grupo puede tener diferentes permisos sobre lo que pueden acceder y editar.',
+    'User List' => 'Lista de Usuarios',
+    'View all users in your system. Click a user to edit their profile and permissions.' => 'Ve todos los usuarios en tu sistema. Haz clic en un usuario para editar su perfil y permisos.',
+    'Add New User' => 'Agregar Nuevo Usuario',
+    'Click here to invite or create a new user. You can set their permissions and add them to groups.' => 'Haz clic aquí para invitar o crear un nuevo usuario. Puedes configurar sus permisos y agregarlo a grupos.',
+    'Search Users' => 'Buscar Usuarios',
+    'Search for users by name, email, or username.' => 'Busca usuarios por nombre, email o nombre de usuario.',
+
+    // Categories Tour
+    'Categories & Organization' => 'Categorías y Organización',
+    'Learn how to use categories to organize your content.' => 'Aprende cómo usar categorías para organizar tu contenido.',
+    'Category Groups' => 'Grupos de Categorías',
+    'Categories are organized into groups. Each group serves a different purpose - like \'Topics\', \'Tags\', or \'Departments\'.' => 'Las categorías se organizan en grupos. Cada grupo sirve para un propósito diferente, como "Temas", "Etiquetas" o "Departamentos".',
+    'Category List' => 'Lista de Categorías',
+    'View and manage categories in the selected group. Categories can be nested to create hierarchies.' => 'Ve y gestiona categorías en el grupo seleccionado. Las categorías pueden anidarse para crear jerarquías.',
+    'Create Category' => 'Crear Categoría',
+    'Add new categories to organize your content. Categories can have their own fields for additional information.' => 'Agrega nuevas categorías para organizar tu contenido. Las categorías pueden tener sus propios campos para información adicional.',
+    'Reorder Categories' => 'Reordenar Categorías',
+    'Drag and drop categories to reorder them or nest them under other categories.' => 'Arrastra y suelta categorías para reordenarlas o anidarlas bajo otras categorías.',
+
+    // Globals Tour
+    'Global Content' => 'Contenido Global',
+    'Learn about globals - content that appears across your entire site.' => 'Aprende sobre globales: contenido que aparece en todo tu sitio.',
+    'Global Sets' => 'Conjuntos Globales',
+    'Globals are single pieces of content that exist site-wide, like company information, footer content, or site settings.' => 'Los globales son piezas únicas de contenido que existen en todo el sitio, como información de la empresa, contenido del pie de página o configuración del sitio.',
+    'Global Fields' => 'Campos Globales',
+    'Each global set has its own fields. Changes here affect the entire site - for example, updating your company phone number.' => 'Cada conjunto global tiene sus propios campos. Los cambios aquí afectan a todo el sitio, por ejemplo, actualizar el número de teléfono de tu empresa.',
+    'Save Changes' => 'Guardar Cambios',
+    'Save your changes to update the global content across your site.' => 'Guarda tus cambios para actualizar el contenido global en todo tu sitio.',
+];

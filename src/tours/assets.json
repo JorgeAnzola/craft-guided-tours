@@ -1,0 +1,60 @@
+{
+    "title": "Managing Assets",
+    "description": "Learn how to upload, organize, and manage your files and images.",
+    "icon": "image",
+    "category": "assets",
+    "priority": 20,
+    "autoStart": false,
+    "page": "assets*",
+    "steps": [
+        {
+            "element": "#sidebar",
+            "popover": {
+                "title": "Asset Volumes",
+                "description": "Assets are organized into volumes (like 'Images' or 'Documents'). Each volume can have its own settings and permissions.",
+                "side": "right",
+                "align": "start"
+            }
+        },
+        {
+            "element": "#main-content .elements",
+            "popover": {
+                "title": "Asset Browser",
+                "description": "Browse your files here. You can switch between thumbnail view and list view. Double-click any asset to edit its details.",
+                "side": "left"
+            }
+        },
+        {
+            "element": ".upload-btn, [data-action=\"upload\"], #upload-btn",
+            "popover": {
+                "title": "Upload Files",
+                "description": "Click here to upload new files, or simply drag and drop files directly into the browser area.",
+                "side": "bottom"
+            }
+        },
+        {
+            "element": ".folder-btn, [data-action=\"createFolder\"], .newfolder",
+            "popover": {
+                "title": "Create Folders",
+                "description": "Organize your assets into folders to keep things tidy. You can nest folders within folders.",
+                "side": "bottom"
+            }
+        },
+        {
+            "element": ".search, #search",
+            "popover": {
+                "title": "Search Assets",
+                "description": "Search for assets by filename, title, or other metadata.",
+                "side": "bottom"
+            }
+        },
+        {
+            "element": ".view-btns, [data-view]",
+            "popover": {
+                "title": "View Options",
+                "description": "Switch between thumbnail grid view and detailed list view depending on your preference.",
+                "side": "bottom"
+            }
+        }
+    ]
+}

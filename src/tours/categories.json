@@ -1,0 +1,44 @@
+{
+    "title": "Categories & Organization",
+    "description": "Learn how to use categories to organize your content.",
+    "icon": "tags",
+    "category": "content",
+    "priority": 15,
+    "autoStart": false,
+    "page": "categories*",
+    "steps": [
+        {
+            "element": "#sidebar",
+            "popover": {
+                "title": "Category Groups",
+                "description": "Categories are organized into groups. Each group serves a different purpose - like 'Topics', 'Tags', or 'Departments'.",
+                "side": "right",
+                "align": "start"
+            }
+        },
+        {
+            "element": "#main-content .elements",
+            "popover": {
+                "title": "Category List",
+                "description": "View and manage categories in the selected group. Categories can be nested to create hierarchies.",
+                "side": "left"
+            }
+        },
+        {
+            "element": ".btn.submit, [href*=\"categories\"][href*=\"/new\"]",
+            "popover": {
+                "title": "Create Category",
+                "description": "Add new categories to organize your content. Categories can have their own fields for additional information.",
+                "side": "bottom"
+            }
+        },
+        {
+            "element": ".structure, .structureeditor",
+            "popover": {
+                "title": "Reorder Categories",
+                "description": "Drag and drop categories to reorder them or nest them under other categories.",
+                "side": "left"
+            }
+        }
+    ]
+}

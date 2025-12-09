@@ -1,0 +1,51 @@
+{
+    "name": "jorgeanzola/craft-guided-tours",
+    "description": "Interactive guided tours for the Craft CMS control panel to help users learn and navigate the admin interface",
+    "type": "craft-plugin",
+    "version": "1.0.0",
+    "keywords": [
+        "craft",
+        "cms",
+        "craftcms",
+        "craft-plugin",
+        "guided tours",
+        "tutorials",
+        "onboarding",
+        "help",
+        "training"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "jorgeanzola",
+            "homepage": "https://jorgeanzola.com"
+        }
+    ],
+    "support": {
+        "docs": "https://github.com/jorgeanzola/craft-guided-tours/blob/main/README.md",
+        "issues": "https://github.com/jorgeanzola/craft-guided-tours/issues",
+        "source": "https://github.com/jorgeanzola/craft-guided-tours"
+    },
+    "require": {
+        "php": ">=8.2",
+        "craftcms/cms": "^5.0.0"
+    },
+    "require-dev": {
+        "craftcms/ecs": "dev-main",
+        "craftcms/phpstan": "dev-main"
+    },
+    "autoload": {
+        "psr-4": {
+            "jorgeanzola\\guidedtours\\": "src/"
+        }
+    },
+    "extra": {
+        "name": "Guided Tours",
+        "handle": "guided-tours",
+        "developer": "jorgeanzola",
+        "developerUrl": "https://jorgeanzola.com",
+        "documentationUrl": "https://github.com/jorgeanzola/craft-guided-tours/blob/main/README.md",
+        "changelogUrl": "https://raw.githubusercontent.com/jorgeanzola/craft-guided-tours/main/CHANGELOG.md",
+        "class": "jorgeanzola\\guidedtours\\GuidedTours"
+    }
+}
